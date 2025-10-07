@@ -306,5 +306,78 @@ Feeds can include:
 - It supports **prevention**, **detection**, and **response**
 - A solid SOC depends on good intel to stay one step ahead of adversaries
 
------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------
+
+# 🧰 Threat Intelligence Tools  
+### 📚 SOC Level 1 – TryHackMe  
+_Last updated: Sept 2025_
+
+This note summarizes key threat intelligence tools used in SOC environments. These tools help analysts **collect**, **analyze**, and **share** cyber threat data effectively.
+
+---
+
+## 🧠 Why Use Threat Intel Tools?
+
+Threat Intel tools support:
+- Proactive defense (blocking threats before they strike)
+- Faster alert triage (enriching alerts with intel)
+- Better incident response (knowing your adversaries)
+- Sharing knowledge across teams and orgs
+
+---
+
+## 🔗 Core Threat Intel Tools
+
+| Tool | Type | What It Does | Why It Matters |
+|------|------|---------------|----------------|
+| **VirusTotal** | Threat Lookup | Scans files, hashes, IPs, domains with dozens of antivirus engines | Quick check for malicious indicators |
+| **AbuseIPDB** | IP Reputation | Crowdsourced database of abusive IPs | Helps block/alert on bad IPs |
+| **AlienVault OTX** | Threat Feed | Open threat sharing platform with IOCs, pulses, actors | Crowd-powered intel; integrates with SIEMs |
+| **MISP** | Platform | Malware Information Sharing Platform – share and receive intel | Used by SOCs to automate intel exchange |
+| **Shodan** | Search Engine | Finds devices/services exposed to the internet | Great for footprinting and exposure analysis |
+| **Censys** | Search Engine | Like Shodan, used to discover internet-facing infrastructure | Helps identify threat surfaces or attacker infrastructure |
+| **Any.Run** | Malware Sandbox | Interactive malware analysis in real-time | Safe place to "watch" malware behavior |
+| **Hybrid Analysis** | Sandbox | Automated malware analysis reports + IOCs | Great for finding related malware families |
+| **MalwareBazaar** | Malware Samples | Download and research known malware samples | Used for deeper malware reverse engineering |
+| **ThreatFox** | IOC Feed | IOC database with context on malware families | Useful for hunting or blocking known bad IOCs |
+| **MITRE ATT&CK** | Framework | Maps attacker behavior via tactics, techniques, procedures (TTPs) | Standard framework for threat detection and response |
+| **Engage (MITRE)** | Deception | Plan and deploy active defense (e.g., honeypots, fake personas) | Helps slow down and trap attackers |
+| **OpenCTI** | Platform | Threat intelligence management + visualization | SOC teams use it to centralize intel data |
+| **Maltego** | Link Analysis | Graph-based tool for investigating threat infrastructure | Helps visualize attacker relationships and links |
+
+---
+
+## 🔎 Bonus Lookup Tools
+
+| Tool | Use |
+|------|-----|
+| `whois` | Look up domain owner info |
+| `nslookup` | DNS record investigation |
+| `urlscan.io` | Scan and preview suspicious URLs |
+| `hunter.io` | Find associated email addresses/domains |
+| `Hashlookup` | Look up known file hashes (MD5, SHA256) |
+
+---
+
+## 🧪 Sample Use Cases
+
+- ✅ Scan a suspicious domain in VirusTotal  
+- ✅ Check login attempt IPs in AbuseIPDB  
+- ✅ Enrich SIEM alerts with AlienVault OTX  
+- ✅ Analyze malware behavior in Any.Run  
+- ✅ Track phishing kit infrastructure in Shodan
+
+---
+
+## 🔐 TL;DR Cheat Sheet
+
+- **VirusTotal** = Is this file or domain bad?
+- **AlienVault OTX** = What's the latest threat campaign?
+- **MISP** = Share threat info with other orgs
+- **MITRE ATT&CK** = What techniques are attackers using?
+- **Shodan/Censys** = What's exposed on the internet?
+- **Hybrid Analysis** = How does this malware behave?
+- **Maltego** = What's the attacker's infrastructure map?
+
+-------------------------------------------------------------------------------------------------
 
