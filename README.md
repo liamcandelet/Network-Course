@@ -209,3 +209,102 @@ The **OSI Model (Open Systems Interconnection)** is a conceptual framework that 
 
 ---------------------------------------------------------------------------------
 
+# 🧠 Intro to Cyber Threat Intelligence (CTI)  
+## 📚 SOC Level 1 – TryHackMe
+
+---
+
+## 🕵️‍♂️ What Is Cyber Threat Intelligence (CTI)?
+
+**Cyber Threat Intelligence (CTI)** is the process of collecting, analyzing, and applying data about potential or current cyber threats to help organizations make informed decisions and defend proactively.
+
+CTI helps organizations:
+- Understand **who** is targeting them
+- Predict **how** they may be attacked
+- Know **what indicators** to look for
+- Develop **mitigations and response plans**
+
+---
+
+## 🎯 Key Objectives of CTI
+
+| Goal | Description |
+|------|-------------|
+| 🌐 Situational Awareness | Know your threat landscape, actors, and assets |
+| 🧱 Proactive Defense | Enable detection/prevention before compromise |
+| 🛡️ Incident Response | Accelerate triage, investigation, and containment |
+| 🔁 Feedback Loop | Improve security posture based on new intel |
+
+---
+
+## 🔍 Types of Threat Intelligence
+
+| Type | Description | Example |
+|------|-------------|---------|
+| **Strategic** | High-level overview of threats and risks (for execs) | Nation-state threat reports |
+| **Operational** | Details of current campaigns, TTPs, and motivations | Ongoing phishing campaigns |
+| **Tactical** | Specific technical details used in attacks | Indicators of compromise (IOCs), hashes, domains |
+| **Technical** | Raw data feeds useful for detection systems | IP lists, malware signatures, log anomalies |
+
+---
+
+## 🔗 Threat Intelligence Feeds
+
+**Feeds** provide continuously updated threat data from trusted sources.
+
+Examples:
+- AlienVault OTX
+- Recorded Future
+- MISP (Malware Information Sharing Platform)
+- IBM X-Force Exchange
+- VirusTotal
+- Abuse.ch
+
+Feeds can include:
+- IPs, hashes, URLs
+- TTPs
+- Actor attribution
+- Campaign context
+
+---
+
+## 🧠 Threat Actor Basics
+
+| Term | Definition |
+|------|------------|
+| **Threat Actor** | Individual/group conducting malicious activity |
+| **APT (Advanced Persistent Threat)** | Skilled, organized, often nation-state backed |
+| **TTPs** | Tactics, Techniques, and Procedures used by attackers |
+| **Indicators of Compromise (IOCs)** | Forensic artifacts (e.g., hash, domain, registry entry) that indicate a breach |
+
+---
+
+## ⚙️ CTI Tools & Platforms
+
+- MISP (Sharing platform for threat intel)
+- Maltego (Link analysis & investigation)
+- ATT&CK Navigator (Mapping TTPs)
+- OpenCTI (Intel lifecycle management)
+- Shodan / Censys (Open-source footprinting)
+
+---
+
+## 📌 Why CTI Matters in a SOC
+
+| Benefit | Impact |
+|---------|--------|
+| Better detection rules | Based on real-world actor behavior |
+| Context for alerts | Prioritize based on known threat groups |
+| Stronger defenses | Proactively block C2 infrastructure or malicious tools |
+| Informed response | Know how to contain, based on TTPs |
+
+---
+
+## ✅ Summary
+
+- CTI turns raw data into **actionable security insight**
+- It supports **prevention**, **detection**, and **response**
+- A solid SOC depends on good intel to stay one step ahead of adversaries
+
+-----------------------------------------------------------------------------------------------------
+
