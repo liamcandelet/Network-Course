@@ -424,6 +424,8 @@ rule Suspicious_PDF
   condition:
     $pdf at 0 and $js and $obj
 }
+----------
+
 🔍 What This Rule Does:
 Looks for a file that:
 
