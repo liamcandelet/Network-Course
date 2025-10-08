@@ -381,3 +381,105 @@ Threat Intel tools support:
 
 -------------------------------------------------------------------------------------------------
 
+# 🔍 YARA – The Pattern Matching Swiss Army Knife 🧠  
+### 📚 TryHackMe – SOC Level 1 / Threat Intel Tools  
+_Last updated: Sept 2025_
+
+---
+
+## 📘 What Is YARA?
+
+**YARA** is a tool used to identify and classify **malware** based on patterns (or rules) found in files, memory, and executables. It's especially useful in **malware analysis**, **threat hunting**, and **incident response**.
+
+Think of it like “**grep** for malware” — but much more powerful.
+
+---
+
+## 🧠 Why Is YARA Important?
+
+| Use Case | Benefit |
+|----------|---------|
+| Classify malware | Tag known families based on structure or content |
+| Detect malware | Scan systems/files for matches |
+| Threat hunting | Look for known threats in memory, logs, or files |
+| Reverse engineering | Build detection rules after analyzing malware samples |
+
+---
+
+## 🧪 Example YARA Rule
+
+```yara
+rule Suspicious_PDF
+{
+  meta:
+    author = "SOC Analyst"
+    description = "Detects suspicious PDF with embedded JavaScript"
+    threat_level = 3
+
+  strings:
+    $pdf = "%PDF"
+    $js = "/JavaScript"
+    $obj = "obj"
+
+  condition:
+    $pdf at 0 and $js and $obj
+}
+🔍 What This Rule Does:
+Looks for a file that:
+
+Starts with %PDF
+
+Contains /JavaScript
+
+Contains the keyword obj
+
+All conditions must be met for a positive match
+
+🔧 How YARA Works
+📁 1. Define Rules
+Each rule has strings and a condition
+
+🧪 2. Scan Targets
+You can scan:
+
+Files (yara rule.yar sample.exe)
+
+Memory
+
+Directories
+
+📈 3. Get Matches
+YARA prints matches if files contain patterns defined in the rules
+
+🛠️ Common YARA Use Tools
+Tool	Use
+yara CLI	Basic scanning (files, memory)
+yarGen	Auto-generate rules from malware
+yara-python	Use YARA inside Python scripts
+VirusTotal	Supports uploading YARA rules to scan sample base
+Hybrid Analysis	Offers YARA rule matching on sandboxed malware
+
+🧠 Best Practices
+Use meaningful meta tags (author, description, severity)
+
+Combine static strings with wildcards, hex patterns, or regex
+
+Make rules specific enough to avoid false positives
+
+Test rules against clean files & multiple malware samples
+
+🧠 Use YARA In:
+SOCs (detecting threats via rules)
+
+Malware Labs (creating signatures for families)
+
+Threat Hunting (searching across systems for known patterns)
+
+DFIR (Digital Forensics & Incident Response)
+
+🔐 YARA in Threat Intel
+Intel analysts may receive YARA rules in shared IOCs
+
+Rules can help detect malware families mentioned in threat reports
+
+Great way to convert analysis into actionable detection
